@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net9.0-windows7.0": {
+    "net9.0-windows": {
       "Microsoft.Bcl.Cryptography/9.0.21": {
         "type": "package",
         "compile": {
@@ -1218,29 +1218,24 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net9.0-windows7.0": [
+    "net9.0-windows": [
       "Microsoft.Data.SqlClient >= 7.1.2"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\zackd\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\k1r1u\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
+      "projectUniqueName": "D:\\.NET\\finaldotnetproject\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
       "projectName": "ComputerRepairShopManagement",
-      "projectPath": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
-      "packagesPath": "C:\\Users\\zackd\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\obj\\",
+      "projectPath": "D:\\.NET\\finaldotnetproject\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
+      "packagesPath": "C:\\Users\\k1r1u\\.nuget\\packages\\",
+      "outputPath": "D:\\.NET\\finaldotnetproject\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\zackd\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\k1r1u\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -1251,7 +1246,8 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net9.0-windows7.0": {
+        "net9.0-windows": {
+          "framework": "net9.0-windows7.0",
           "targetAlias": "net9.0-windows",
           "projectReferences": {}
         }
@@ -1266,10 +1262,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
-      "net9.0-windows7.0": {
+      "net9.0-windows": {
+        "framework": "net9.0-windows7.0",
         "targetAlias": "net9.0-windows",
         "dependencies": {
           "Microsoft.Data.SqlClient": {
@@ -1288,6 +1285,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[9.0.20, 9.0.20]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[9.0.20, 9.0.20]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[9.0.20, 9.0.20]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[9.0.20, 9.0.20]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
@@ -1296,7 +1311,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

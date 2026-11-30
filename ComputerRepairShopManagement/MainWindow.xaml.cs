@@ -5,10 +5,11 @@ using System.Windows;
 
 namespace ComputerRepairShopManagement
 {
-    public partial class MainWindow : Window
+    // this is still using the old window, might need name changes in the new .xaml file
+    public partial class MainWindowOld : Window
     {
       
-        public MainWindow()
+        public MainWindowOld()
         {
             InitializeComponent();
             Loaded += MainWindow_Loaded;
