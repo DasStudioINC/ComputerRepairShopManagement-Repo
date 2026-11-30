@@ -99,13 +99,13 @@ namespace ComputerRepairShopManagement
         }
 
         private void DeleteCustomer_Click(object sender, RoutedEventArgs e)
-        {
+            {
             var inserted = Backend.DELETE_CUSTOMER_WHERE_CUSTOMER_ID(6);
             LoadCustomers();
             MessageBox.Show(
                 $"Customer successfully deleted!\nCustomer ID: {inserted.CustomerId}"
             );
-        }
+            }
 
         private void gensummary(object sender, RoutedEventArgs e)
         {
