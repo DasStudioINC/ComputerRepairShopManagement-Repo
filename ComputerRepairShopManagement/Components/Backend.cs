@@ -117,7 +117,7 @@ namespace ComputerRepairShopManagement.Components
             }
 
 
-            return (table: table, customers: cus);
+            return (table: table, customer: cus);
         }
 
         /// <summary>
@@ -348,9 +348,9 @@ namespace ComputerRepairShopManagement.Components
         public static void INSERT_INTO_REPAIR_REQUEST(int customerId, DeviceType type, string desc, DateTime repairDate, Status status, decimal serviceCost)
         {
             string query = @"INSERT INTO dbo.RepairRequests 
-                                (CustomerID, DeviceType, ProblemDescription, RepaireDate, Status, ServiceCost)
+                                (CustomerID, DeviceType, ProblemDescription, RepairDate, Status, ServiceCost)
                                 VALUES
-                                (@CustemerID, @DeviceType, @ProblemDescription, @RepaireDate, @Status, @ServiceCost)";
+                                (@CustomerID, @DeviceType, @ProblemDescription, @RepairDate, @Status, @ServiceCost)";
 
             int count = 0;
             try
@@ -391,7 +391,7 @@ namespace ComputerRepairShopManagement.Components
                             ProblemDescription = @Problem,
                             RepairDate = @Date,
                             Status = @Status,
-                            ServiceCost = @Cost
+                            ServiceCost = @ServiceCost
                             WHERE RepairID = @ID";
 
 
