@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj": {}
+    "C:\\Users\\nico4\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj": {}
   },
   "projects": {
-    "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj": {
+    "C:\\Users\\nico4\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
+        "projectUniqueName": "C:\\Users\\nico4\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
         "projectName": "ComputerRepairShopManagement",
-        "projectPath": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
-        "packagesPath": "C:\\Users\\zackd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\zackd\\source\\repos\\ComputerRepairShopManagement\\ComputerRepairShopManagement\\obj\\",
+        "projectPath": "C:\\Users\\nico4\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\ComputerRepairShopManagement.csproj",
+        "packagesPath": "C:\\Users\\nico4\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\nico4\\ComputerRepairShopManagement-Repo\\ComputerRepairShopManagement\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\zackd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\nico4\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -74,7 +74,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

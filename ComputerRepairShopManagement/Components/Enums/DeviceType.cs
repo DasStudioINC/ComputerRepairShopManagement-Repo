@@ -10,6 +10,9 @@ namespace ComputerRepairShopManagement.Components.Enums
     public enum DeviceType
     {
         DESKTOP,
-        LAPTOP
+        LAPTOP,
+        PRINTER,
+        MONITOR,
+        TABLET
     }
 }

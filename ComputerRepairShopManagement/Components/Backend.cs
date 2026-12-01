@@ -11,7 +11,7 @@ namespace ComputerRepairShopManagement.Components
     public static class Backend
     {
 
-        private static string connectionString = "Server=zackies\\SQLEXPRESS;Database=TechFixDB;Trusted_Connection=True;TrustServerCertificate=True;";
+        private static string connectionString = "Server=ORDI_NICOLAS\\SQLEXPRESS;Database=TechFixDB;Trusted_Connection=True;TrustServerCertificate=True;";
 
 
 
@@ -360,10 +360,10 @@ namespace ComputerRepairShopManagement.Components
                     using(SqlCommand cmd = new SqlCommand(query, connection))
                     {
                         cmd.Parameters.AddWithValue("@CustomerID", customerId);
-                        cmd.Parameters.AddWithValue("@DeviceType", type);
+                        cmd.Parameters.AddWithValue("@DeviceType", type.ToString().Replace("_", " "));
                         cmd.Parameters.AddWithValue("@ProblemDescription", desc);
                         cmd.Parameters.AddWithValue("@RepairDate", repairDate);
-                        cmd.Parameters.AddWithValue("@Status", status);
+                        cmd.Parameters.AddWithValue("@Status", status.ToString().Replace("_", " "));
                         cmd.Parameters.AddWithValue("@ServiceCost", serviceCost);
 
                         connection.Open();
@@ -406,10 +406,10 @@ namespace ComputerRepairShopManagement.Components
                         OrgRepair = SELECT_FROM_REPAIRE_REQUEST_WHERE_REPAIR_ID(repairID).request;
                         cmd.Parameters.AddWithValue("@ID", repairID);
                         cmd.Parameters.AddWithValue("@CusID", customerID != null ? customerID : OrgRepair.CustomerID);
-                        cmd.Parameters.AddWithValue("@Type", type != null ? type : OrgRepair.DeviceType);
+                        cmd.Parameters.AddWithValue("@Type", type != null ? type.Value.ToString().Replace("_", " ") : OrgRepair.DeviceType);
                         cmd.Parameters.AddWithValue("@Problem", desc != null ? desc : OrgRepair.ProblemDescription);
                         cmd.Parameters.AddWithValue("@Date", repairDate != null ? repairDate : OrgRepair.RepairDate);
-                        cmd.Parameters.AddWithValue("@Status", status != null ? status : OrgRepair.Status);
+                        cmd.Parameters.AddWithValue("@Status", status != null ? status.Value.ToString().Replace("_", " ") : OrgRepair.Status);
                         cmd.Parameters.AddWithValue("@ServiceCost", serviceCost != null ? serviceCost : OrgRepair.ServiceCost);
 
 
